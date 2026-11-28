@@ -1,6 +1,5 @@
 ## 🧠 Witle Academy SQL Assignment 2 
 
-
 ---
 ## 🗺️ Project overview:
 
@@ -19,7 +18,6 @@ Nomsa Dlamini, the Financial Director, and Bongani Twala, the National Sales Man
 ###### Task 8 - Margin Moved
 
 ----
-
 ## 📦 The dataset
 
 The full dataset contains six CSV files. 
@@ -55,7 +53,6 @@ has no value of its own, only the sum of its lines. And `channel` appears on bot
 `sales_orders` - use whichever the question points at, and be ready to explain why they agree. 
 
 ----
-
 ## Skills demonstrated
 - SQL — Joins, Aggregations, CASE expressions, CTEs, window functions, ranking
 - DAX — time intelligence, ranking, customer cohort logic
@@ -70,7 +67,6 @@ has no value of its own, only the sum of its lines. And `channel` appears on bot
 - GitHub
   
 ----
-
 ##### Task 1 - Channel performance 
 Nomsa needs the revenue split by channel for FY2024 and FY2025 side by side, with the growth rate between them. One row per channel, three figures on each. 
 FY2024 is orders placed on or before 30 June 2024. FY2025 is everything after that.
@@ -143,11 +139,10 @@ Gross margin fell from 34.7% in FY2024 to 33.0% in FY2025, while revenue grew ne
 
 [image alt](
 
+----
 ## 🔍 Key insights
 
 ----
-
-
 ## 📬 References
 
 🔗[DAX function reference](https://learn.microsoft.com/dax/)
