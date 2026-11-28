@@ -94,7 +94,7 @@ For each product line, return revenue, cost of goods, gross profit and gross mar
 Nomsa suspects the business is being paid more slowly than it used to be, and wants to know where the problem sits. For each channel, return the number of invoices, how many have been settled, how many are still open, the average number of days taken to settle, and the total value still outstanding. In two or three sentences: what does this tell you, and which channel would you investigate first? 
 ##### Task 3 Answer - The collections problem 
 
-![image alt]
+![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%203.png?raw=true)
 
 ###### I would investiage first the Wholesale channel as this is where the collections problem sits. It has 3,454 invoices still open and R67.7m outstanding, compared to 44 open invoices and R0.73m outstanding for Subscription. 
 
