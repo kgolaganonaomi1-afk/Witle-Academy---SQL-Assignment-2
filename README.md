@@ -120,6 +120,8 @@ Trade promotions are how Sizwe supports its wholesale accounts. Bongani thinks s
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%205B.png?raw=true)
 
+###### I would recommend the offer the top three [Umhlanga Fresh 108 (R3.25m), Kalahari Kitchen 42 (R2.32m) and Ridgeway Foods 308 (R2.32m)] a trade support as they are the highest revenue Wholesale customers. This would attract customer loyalty and for the customer not to go to a competitor, who does give them trade promotion support.
+
 ##### Task 6 - Are the sales representatives hitting target? 
 Each sales representative carries a monthly revenue target. Return every sales representative with their territory, their monthly target, their actual FY2025 monthly average, and that average as a percentage of target. Sort by percentage of target, best first. Every sales representative must appear, including any who generated no revenue. 
 ##### Task 6 Answer - Are the sales representatives hitting target? 
