@@ -79,7 +79,7 @@ FY2024 is orders placed on or before 30 June 2024. FY2025 is everything after th
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%201.png?raw=true)
 
-###### Subscription and Wholesale channels performed at almost the same rate: Subscription grew 8.84% and Wholesale grew 8.85%. Wholesale generated the most revenue growth, + R27m vs + R12m (rounded off) from Subscription.
+###### Subscription and Wholesale channels performed at almost the same rate: Subscription grew 8.84% and Wholesale grew 8.85%. Wholesale generated the most revenue growth, + R27m (rounded off) vs + R12m (rounded off) from Subscription.
 
 
 ##### Task 2 - Where the profit actually comes from 
