@@ -104,7 +104,7 @@ Bongani wants a one-page list of the ten largest customers by FY2025 revenue, sh
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%204A.png?raw=true)
 
-Full list limited to 10
+                                              Full list limited to 10
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%204B.png?raw=true)
 
@@ -116,9 +116,9 @@ Trade promotions are how Sizwe supports its wholesale accounts. Bongani thinks s
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%205A.png?raw=true)
 
-Full List
+                                              Full List Limited to 15
 
-![image alt]https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%205B.png?raw=true
+![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%205B.png?raw=true)
 
 ##### Task 6 - Are the sales representatives hitting target? 
 Each sales representative carries a monthly revenue target. Return every sales representative with their territory, their monthly target, their actual FY2025 monthly average, and that average as a percentage of target. Sort by percentage of target, best first. Every sales representative must appear, including any who generated no revenue. 
