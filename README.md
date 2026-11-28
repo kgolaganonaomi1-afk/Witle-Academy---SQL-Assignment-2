@@ -126,7 +126,11 @@ Trade promotions are how Sizwe supports its wholesale accounts. Bongani thinks s
 Each sales representative carries a monthly revenue target. Return every sales representative with their territory, their monthly target, their actual FY2025 monthly average, and that average as a percentage of target. Sort by percentage of target, best first. Every sales representative must appear, including any who generated no revenue. 
 ##### Task 6 Answer - Are the sales representatives hitting target? 
 
-[image alt](
+![image alt]
+
+                                               Full List of all 18 Sales Representatives
+
+![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%206B.png?raw=true)                                              
 
 ##### Task 7 - The shape of the year 
 Return monthly revenue across the full two years, with the percentage change on the previous month and a rolling three-month average alongside it. In two sentences: is there a seasonal pattern, and when is Sizwe's quietest month?
