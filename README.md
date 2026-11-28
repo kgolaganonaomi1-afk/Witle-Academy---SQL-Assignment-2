@@ -79,11 +79,16 @@ FY2024 is orders placed on or before 30 June 2024. FY2025 is everything after th
 
 [image alt](
 
+oth channels grew at almost the same rate in FY2025 - Wholesale grew 8.85% from R308.2m to R335.4m, and Subscription grew 8.84% from R132.8m to R144.6m. Wholesale drove most of the absolute growth, adding R27.3m vs R11.7m for Subscription, so the channel mix stayed stable at ~70% Wholesale / 30% Subscription.
+
+
 ##### Task 2 - Where the profit actually comes from 
 For each product line, return revenue, cost of goods, gross profit and gross margin percentage. Sort by gross profit. In one or two sentences under your query: which line earns the most profit, and is it the same line that earns the highest margin? 
 ##### Task 2 Answer - Where the profit actually comes from 
 
 [image alt](
+
+House Blend earns the most profit at R107.1m on R279.5m revenue, despite not having the highest margin. Single Origin has the highest margin at 44.27%, compared to 38.33% for House Blend. Bulk Commercial is the clear outlier - it is the second-largest line by revenue at R271.2m but earns only R54.1m profit because its margin is just 19.90%.
 
 ##### Task 3 - The collections problem 
 Nomsa suspects the business is being paid more slowly than it used to be, and wants to know where the problem sits. For each channel, return the number of invoices, how many have been settled, how many are still open, the average number of days taken to settle, and the total value still outstanding. In two or three sentences: what does this tell you, and which channel would you investigate first? 
