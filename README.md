@@ -96,7 +96,7 @@ Nomsa suspects the business is being paid more slowly than it used to be, and wa
 
 ![image alt]
 
-###### I would investiage first the Wholesale channel as this is where the collections problem sits. It has 3,454 invoices still open and R67.7m outstanding, compared to only 44 open invoices and R0.73m outstanding for Subscription. 
+###### I would investiage first the Wholesale channel as this is where the collections problem sits. It has 3,454 invoices still open and R67.7m outstanding, compared to 44 open invoices and R0.73m outstanding for Subscription. 
 
 ##### Task 4 - The ten accounts that matter most 
 Bongani wants a one-page list of the ten largest customers by FY2025 revenue, showing the trading name, segment, province, the sales representative who owns the account, and the revenue. Not every customer has a sales representative. Make sure your query does not silently drop anyone. 
