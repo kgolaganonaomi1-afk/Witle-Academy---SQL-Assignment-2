@@ -102,7 +102,13 @@ Nomsa suspects the business is being paid more slowly than it used to be, and wa
 Bongani wants a one-page list of the ten largest customers by FY2025 revenue, showing the trading name, segment, province, the sales representative who owns the account, and the revenue. Not every customer has a sales representative. Make sure your query does not silently drop anyone. 
 ##### Task 4 Answer - The ten accounts that matter most 
 
-[image alt](
+![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%204A.png?raw=true)
+
+Full list limited to 10
+
+![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%204B.png?raw=true)
+
+###### The "COALESCE" function was used to inspect that every customer has a sales representative and there were no "NULL" vales. Every customer therefore has a sales representative based off the output from the query.
 
 ##### Task 5 - A commercial gap 
 Trade promotions are how Sizwe supports its wholesale accounts. Bongani thinks some sizeable customers have been getting nothing. Return the fifteen highest-revenue Wholesale customers who have never received a trade promotion, with their segment and province. One sentence: what would you recommend doing about the top three? 
