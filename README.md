@@ -48,9 +48,8 @@ The full dataset contains six CSV files.
 
 • rep_visits.customer_id and trade_promotions.customer_id → customers.customer_id
 
-Two things to notice before you start. Revenue lives on `sales_lines`, not on `sales_orders` - an order 
-has no value of its own, only the sum of its lines. And `channel` appears on both `customers` and 
-`sales_orders` - use whichever the question points at, and be ready to explain why they agree. 
+PS: Revenue lives on `sales_lines`, not on `sales_orders` - an order has no value of its own, only the sum of its lines. 
+PS: `channel` appears on both `customers` `sales_orders` - use whichever the question points at, and be ready to explain why they agree. 
 
 ----
 ## Skills demonstrated
