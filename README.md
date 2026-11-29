@@ -2,8 +2,7 @@
 ---
 ## 🗺️ Project overview:
 
-Joined oined Sizwe Coffee as a Junior Data Analyst. The Financial Year(FY) ended on 30 June 2025 and the year-end review is in two weeks. 
-Nomsa Dlamini, the Financial Director, and Bongani Twala, the National Sales Manager, have each sent you a list of things they want to understand before that meeting. 
+This project was done for Nomsa Dlamini, the Financial Director, and Bongani Twala, the National Sales Manager, ahead of their meeting.Nomsa wanted to understand the money side — where revenue and profit are coming from, whether we are getting paid on time, how the year shapes up, and why gross margin fell from 34.7% in FY2024 to 33.0% in FY2025 even though revenue grew by about 9%.Bongani wanted to understand the sales side — who our biggest customers are, which sizeable Wholesale customers are not getting any trade promotion support, whether the sales reps are hitting their targets, and when in the year we are busiest and quietest.
 
 # The tasks 
 ###### Task 1 - Channel performance 
@@ -45,9 +44,9 @@ The full dataset contains six CSV files.
 • ar_ledger.customer_id → customers.customer_id
 
 • rep_visits.customer_id and trade_promotions.customer_id → customers.customer_id
-
+Two things were important throughout the analysis.
 PS: Revenue lives on `sales_lines`, not on `sales_orders` - an order has no value of its own, only the sum of its lines. 
-PS: `channel` appears on both `customers` `sales_orders` - use whichever the question points at, and be ready to explain why they agree. 
+PS: `channel` appears on both `customers` `sales_orders` - use whichever the question points at, and be ready to explain why they agree because customers mostly order through their own channel.
 
 ----
 ## 💻 Skills demonstrated
@@ -60,11 +59,12 @@ PS: `channel` appears on both `customers` `sales_orders` - use whichever the que
 
 ## 💻 How to run: Tools
 - Databricks (SQL)
-- DAX
 - GitHub
   
 ----
 ## 💻 Queries Run and Results Output 
+
+All queries were run in Databricks (SQL), and each task is written up below with the query, the result, and what it means for Nomsa and Bongani.
 
 ##### Task 1 - Channel performance 
 Nomsa needs the revenue split by channel for FY2024 and FY2025 side by side, with the growth rate between them. One row per channel, three figures on each. 
