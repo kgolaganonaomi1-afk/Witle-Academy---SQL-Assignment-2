@@ -33,7 +33,7 @@ The full dataset contains six CSV files.
 | `trade_promotions` | 640 | Promotional support given to a customer on a SKU |
 | `vendors.csv` | 74 | Suppliers - type, payment terms |
 
-## How the tables connect.
+## 📦 How the tables connect
 
 • sales_orders.customer_id → customers.customer_id
 
@@ -51,7 +51,7 @@ PS: Revenue lives on `sales_lines`, not on `sales_orders` - an order has no valu
 PS: `channel` appears on both `customers` `sales_orders` - use whichever the question points at, and be ready to explain why they agree. 
 
 ----
-## Skills demonstrated
+## 💻 Skills demonstrated
 - SQL: Joins (Task 2, 3, 4, 5, 6); Aggregations (Task 2, 6); CASE (Task 1, 3, 8); Expressions (Task 1, 3, 8); CTEs (Task 7); Window Functions(Task 1, 3, 8), Ranking (Task 1, 3, 8)
 - DAX: time intelligence, ranking, customer cohort logic
 - Data validation and reconciliation
@@ -65,7 +65,7 @@ PS: `channel` appears on both `customers` `sales_orders` - use whichever the que
 - GitHub
   
 ----
-# Queries Run and Results Output 
+## 💻 Queries Run and Results Output 
 
 ##### Task 1 - Channel performance 
 Nomsa needs the revenue split by channel for FY2024 and FY2025 side by side, with the growth rate between them. One row per channel, three figures on each. 
@@ -191,7 +191,7 @@ Revenue peaks in June-July, then drops steadily to December. December-January ar
 
 ## ⭐ Let's Connect
 
-- 💼 LinkedIn: https://www.linkedin.com/in/kgolagano-naomi-selebano/
-- 📧 Email: kgolaganonaomi1@gmail.com
+💼 LinkedIn: https://www.linkedin.com/in/kgolagano-naomi-selebano/
+📧 Email: kgolaganonaomi1@gmail.com
 
- ---
+---
