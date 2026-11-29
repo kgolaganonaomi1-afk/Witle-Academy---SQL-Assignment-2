@@ -2,7 +2,6 @@
 
 
 ## 🗺️ Project overview:
-
 This project was done for Nomsa Dlamini, the Financial Director, and Bongani Twala, the National Sales Manager, ahead of their meeting.Nomsa wanted to understand the money side — where revenue and profit are coming from, whether we are getting paid on time, how the year shapes up, and why gross margin fell from 34.7% in FY2024 to 33.0% in FY2025 even though revenue grew by about 9%.Bongani wanted to understand the sales side — who our biggest customers are, which sizeable Wholesale customers are not getting any trade promotion support, whether the sales reps are hitting their targets, and when in the year we are busiest and quietest.
 
 # The tasks 
@@ -17,7 +16,6 @@ This project was done for Nomsa Dlamini, the Financial Director, and Bongani Twa
 
 
 ## 📦 The dataset
-
 The full dataset contains six CSV files. 
 
 | File | Rows | Description |
@@ -52,7 +50,6 @@ PS: `channel` appears on both `customers` `sales_orders` - use whichever the que
 
 
 ## 💻 Skills demonstrated
-
 ###### SQL Joins — Task 2, 3, 4, 5, 6
 Used to join sales_lines to sales_orders for revenue, rep_visits.customer_id and trade_promotions.customer_id to customers.customer_id, and customers to sales reps. Also used LEFT JOIN in Task 4 and Task 6 so no customer or rep was dropped if they had no rep or no revenue.Aggregations — Task 2, 6, 7, 8
 Used SUM() for revenue, cost and gross profit, COUNT() for invoices, and AVG() for days to settle and monthly average revenue. Grouped by product line, channel, rep, and month.
@@ -60,7 +57,7 @@ Used SUM() for revenue, cost and gross profit, COUNT() for invoices, and AVG() f
 CASE to create FY2024 and FY2025 from order_date, to flag invoices as settled vs still open, and to split revenue by financial year for the margin analysis.
 ###### Expressions — Task 1, 3, 8
 Calculated gross margin %, share of revenue %, growth %, % of target, and days to settle using gross_profit / revenue, revenue / total_revenue, and settled_date - invoice_date.
-###### .CTEs — Task 7, 8
+###### CTEs — Task 7, 8
 Used CTEs to first calculate yearly totals and monthly totals, then join them back to calculate share of revenue, rolling 3-month average, and month-on-month change without repeating the same logic.
 ###### Window Functions / Ranking — Task 1, 3, 7, 8
 Used LAG() for previous month revenue, rolling average over 3 months, and ROW_NUMBER() / RANK() style logic to get Top 10 customers in Task 4 and Top 15 in Task 5.
@@ -72,13 +69,12 @@ Checked for duplicate joins, missing reps, and open vs settled invoices, and wro
 
 
 ## 💻 How to run: Tools
-- Databricks (SQL)
-- GitHub
-- DAX 
+Databricks (SQL)
+GitHub
+DAX 
   
 
 ## 💻 Queries Run and Results Output 
-
 All queries were run in Databricks (SQL), and each task is written up below with the query, the result, and what it means for Nomsa and Bongani.
 
 ##### Task 1 - Channel performance 
@@ -180,7 +176,6 @@ Gross margin fell from 34.7% in FY2024 to 33.0% in FY2025, while revenue grew ne
 
 
 ## 🔍 Key insights: Main Findings for Nomsa and Bongani. 
-
 ###### 1. Growth is real, but it is all Wholesale and all Bulk
 Total revenue grew from R441m to R480m, up about 9%. Wholesale drove most of it, +R27m vs +R12m from Subscription. Inside that, Bulk Commercial did all the heavy lifting, going from R110.3m to R161.5m, up 46%. We did not grow everywhere, we grew in one channel and one product.
 
@@ -204,12 +199,10 @@ Revenue peaks in June-July, then drops steadily to December. December-January ar
 
 
 ## 📬 References
-
 📘[Nova Retail Group — Sales Analytics by Clarence Mantiya](https://github.com/Clarence-Mantiya/test-project2/blob/main/README.md?plain=1) for Github layout
 
 
 ## ⭐ Let's Connect
-
 💼 LinkedIn: https://www.linkedin.com/in/kgolagano-naomi-selebano/
 📧 Email: kgolaganonaomi1@gmail.com
 
