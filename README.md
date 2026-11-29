@@ -65,7 +65,7 @@ PS: `channel` appears on both `customers` `sales_orders` - use whichever the que
 - GitHub
   
 ----
-# Queries and Output 
+# Queries Run and Results Output 
 
 ##### Task 1 - Channel performance 
 Nomsa needs the revenue split by channel for FY2024 and FY2025 side by side, with the growth rate between them. One row per channel, three figures on each. 
