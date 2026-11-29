@@ -74,16 +74,16 @@ FY2024 is orders placed on or before 30 June 2024. FY2025 is everything after th
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%201.png?raw=true)
 
-###### Subscription and Wholesale channels performed at almost the same rate: Subscription grew 8.84% and Wholesale grew 8.85%. Wholesale generated the most revenue growth, + R27m (rounded off) vs + R12m (rounded off) from Subscription.
+###### Subscription and Wholesale channels performed almost at the same rate: Subscription grew 8.84% and Wholesale grew 8.85%. Wholesale generated the most revenue growth, + R27m (rounded off) vs + R12m (rounded off) from Subscription.
 
 
 ##### Task 2 - Where the profit actually comes from 
-For each product line, return revenue, cost of goods, gross profit and gross margin percentage. Sort by gross profit. In one or two sentences under your query: which line earns the most profit, and is it the same line that earns the highest margin? 
+For each product line, return revenue, cost of goods, gross profit and gross margin percentage. Sort by gross profit. In one or two sentences under your query: which line earns the most profit, and is it the same line that earns the highest margin?  
 ##### Task 2 Answer - Where the profit actually comes from 
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%202.png?raw=true)
 
-###### Product Line: House Blend earns the most profit at R107.1m. Single Origin has the highest margin at 44.27%, compared to 38.33% for House Blend.
+###### Product Line: House Blend earns the most profit at R107.1m. Product Line: Single Origin has the highest margin at 44.27%, compared to 38.33% for Product Line: House Blend.
 
 ##### Task 3 - The collections problem 
 Nomsa suspects the business is being paid more slowly than it used to be, and wants to know where the problem sits. For each channel, return the number of invoices, how many have been settled, how many are still open, the average number of days taken to settle, and the total value still outstanding. In two or three sentences: what does this tell you, and which channel would you investigate first? 
@@ -91,7 +91,7 @@ Nomsa suspects the business is being paid more slowly than it used to be, and wa
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%203.png?raw=true)
 
-###### I would investiage first the Wholesale channel as this is where the collections problem sits. It has 3,454 invoices still open and R67.7m outstanding, compared to 44 open invoices and R0.73m outstanding for Subscription. 
+###### I would first investiage the Wholesale channel as this is where the collections problem sits. Wholesale channel has 3,454 invoices still open and R67.7m outstanding, compared to 44 open invoices and R0.73m outstanding for Subscription channel. 
 
 ##### Task 4 - The ten accounts that matter most 
 Bongani wants a one-page list of the ten largest customers by FY2025 revenue, showing the trading name, segment, province, the sales representative who owns the account, and the revenue. Not every customer has a sales representative. Make sure your query does not silently drop anyone. 
@@ -125,13 +125,17 @@ Each sales representative carries a monthly revenue target. Return every sales r
 
                                                Full List of all 18 Sales Representatives
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%206A.png?raw=true)                                       
+![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%206A.png?raw=true)        
+
+###### Sales represenatives are hitting target except for Sipho Steyn in KwaZulu-Natal and Johan Naidoo in Gauteng North.
 
 ##### Task 7 - The shape of the year 
 Return monthly revenue across the full two years, with the percentage change on the previous month and a rolling three-month average alongside it. In two sentences: is there a seasonal pattern, and when is Sizwe's quietest month?
 ##### Task 7 Answer - The shape of the year 
 
 [image alt](
+
+Yes, there is a clear seasonal change. Revenue peaks mid-year (June–July), declines steadily from August to a December. The cycle repeating consistently across both years. December is Sizwe's quietest month, posting the lowest revenue of each year (29.9M in 2023, 32.6M in 2024). 
 
 ##### Task 8 - Why has the margin moved? 
 Gross margin fell from 34.7% in FY2024 to 33.0% in FY2025, while revenue grew nearly 9%. Nobody can explain it. For each product line, return revenue and gross margin for each financial year, plus that line's share of total revenue in that year. Then answer, in a short paragraph: what caused the margin decline? Your answer must point at specific numbers in your result. 
