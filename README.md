@@ -3,9 +3,8 @@
 ---
 ## 🗺️ Project overview:
 
-You have joined Sizwe Coffee as a junior data analyst. The financial year ended on 30 June 2025 and the year-end review is in two weeks. 
+Joined oined Sizwe Coffee as a Junior Data Analyst. The Financial Year(FY) ended on 30 June 2025 and the year-end review is in two weeks. 
 Nomsa Dlamini, the Financial Director, and Bongani Twala, the National Sales Manager, have each sent you a list of things they want to understand before that meeting. 
-
 
 # The tasks 
 ###### Task 1 - Channel performance 
@@ -53,8 +52,8 @@ PS: `channel` appears on both `customers` `sales_orders` - use whichever the que
 
 ----
 ## Skills demonstrated
-- SQL — Joins, Aggregations, CASE expressions, CTEs, window functions, ranking
-- DAX — time intelligence, ranking, customer cohort logic
+- SQL: Joins (Task 2, 3, 4, 5, 6); Aggregations (Task 2, 6); CASE (Task 1, 3, 8); Expressions (Task 1, 3, 8); CTEs (Task 7); Window Functions(Task 1, 3, 8), Ranking (Task 1, 3, 8)
+- DAX: time intelligence, ranking, customer cohort logic
 - Data validation and reconciliation
 - Data quality auditing and remediation
 - Technical writing and documentation
@@ -66,6 +65,8 @@ PS: `channel` appears on both `customers` `sales_orders` - use whichever the que
 - GitHub
   
 ----
+# Queries and Output 
+
 ##### Task 1 - Channel performance 
 Nomsa needs the revenue split by channel for FY2024 and FY2025 side by side, with the growth rate between them. One row per channel, three figures on each. 
 FY2024 is orders placed on or before 30 June 2024. FY2025 is everything after that.
