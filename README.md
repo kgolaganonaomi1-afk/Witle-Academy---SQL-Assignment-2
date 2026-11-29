@@ -143,13 +143,15 @@ Return monthly revenue across the full two years, with the percentage change on 
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%207C.png?raw=true)
 
-Yes, there is a seasonal pattern. Revenue peaks mid-year June–July, declines steadily from August to a December. The cycle repeating consistently across both years. December-January are Sizwe's quietest months/seasons, posting the lowest revenue of each year (29.9M in 2023, 32.6M in 2024). 
+###### Yes, there is a seasonal pattern. Revenue peaks mid-year June–July, declines steadily from August to a December. The cycle repeating consistently across both years. December-January are Sizwe's quietest months/seasons, posting the lowest revenue of each year (29.9M in 2023, 32.6M in 2024). 
 
 ##### Task 8 - Why has the margin moved? 
 Gross margin fell from 34.7% in FY2024 to 33.0% in FY2025, while revenue grew nearly 9%. Nobody can explain it. For each product line, return revenue and gross margin for each financial year, plus that line's share of total revenue in that year. Then answer, in a short paragraph: what caused the margin decline? Your answer must point at specific numbers in your result. 
 ##### Task 8 - Why has the margin moved? 
 
 [image alt](
+
+###### The margin decline was not because Sizwe Coffee did not make enough revenue got. In short, looking at each product line, not much declined. Bulk was 19.89% last year and 19.91% this year, basically the same. House Blend was 38.32% and now 38.34%, also the same. Single Origin, Capsules, Decaf, were all flat too. What actually happened is we just sold a lot more of the less expensive products. Bulk went from R110.3m to R161.5m, which is like a 46% jump, and its share went from 25% to almost 34% of total revenue. At the same time all the higher-margin stuff went down. So total revenue still grew from R441m to R480m, around 9%, but that growth was all Bulk. Bulk only makes about 20% margin while the others make 35-44%, when Bulk becomes a bigger part of the mix, the overall average declines. That's how Gross margin fell from 34.7% in FY24 to 33.0% in FY25. The product pricing is not problem, it's just the mix shifting to Bulk.
 
 ----
 ## 🔍 Key insights
