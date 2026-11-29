@@ -147,14 +147,40 @@ Return monthly revenue across the full two years, with the percentage change on 
 
 ##### Task 8 - Why has the margin moved? 
 Gross margin fell from 34.7% in FY2024 to 33.0% in FY2025, while revenue grew nearly 9%. Nobody can explain it. For each product line, return revenue and gross margin for each financial year, plus that line's share of total revenue in that year. Then answer, in a short paragraph: what caused the margin decline? Your answer must point at specific numbers in your result. 
-##### Task 8 - Why has the margin moved? 
 
-[image alt](
+##### Task 8 - Margin moved 
+
+![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%208A.png?raw=true)
+
+                                                 Full list evidencing all product lines
+                                                 
+![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%208B.png?raw=true)
 
 ###### The margin decline was not because Sizwe Coffee did not make enough revenue got. In short, looking at each product line, not much declined. Bulk was 19.89% last year and 19.91% this year, basically the same. House Blend was 38.32% and now 38.34%, also the same. Single Origin, Capsules, Decaf, were all flat too. What actually happened is we just sold a lot more of the less expensive products. Bulk went from R110.3m to R161.5m, which is like a 46% jump, and its share went from 25% to almost 34% of total revenue. At the same time all the higher-margin stuff went down. So total revenue still grew from R441m to R480m, around 9%, but that growth was all Bulk. Bulk only makes about 20% margin while the others make 35-44%, when Bulk becomes a bigger part of the mix, the overall average declines. That's how Gross margin fell from 34.7% in FY24 to 33.0% in FY25. The product pricing is not problem, it's just the mix shifting to Bulk.
 
 ----
-## 🔍 Key insights
+## 🔍 Key insights: Main Findings for Nomsa and Bongani1. 
+
+###### 1. Growth is real, but it is all Wholesale and all Bulk
+Total revenue grew from R441m to R480m, up about 9%. Wholesale drove most of it, +R27m vs +R12m from Subscription. Inside that, Bulk Commercial did all the heavy lifting, going from R110.3m to R161.5m, up 46%. We did not grow everywhere, we grew in one channel and one product.
+
+###### 2. The margin drop is a mix problem, not a cost problem
+Overall margin fell from 34.7% to 33.0%. But no product line actually got worse. Bulk stayed at 19.89% to 19.91%, House Blend at 38.32% to 38.34%, and Single Origin at 44.24% to 44.31%. What changed is Bulk's share went from 25.02% to 33.65% of total revenue, while House Blend fell from R141.7m to R115.3m and the other higher-margin lines all fell too.
+
+###### 3. HouseBlend makes the money, Single Origin makes the best rate
+House Blend earns the most profit at R107.1m, even though Single Origin has the highest margin at 44.27% vs 38.33% for House Blend. If House Blend keeps shrinking, our profit pool shrinks with it, because Bulk at 20% margin cannot replace it.
+
+###### 4. The collections problem is Wholesale, not the whole business
+Wholesale has 3,454 invoices still open and R67.7m outstanding. Subscription only has 44 open and R0.73m outstanding. This is not a general customers pay slowly problem, it is a Wholesale problem.
+
+###### 5. izwe Coffee is missing trade support for big Wholesale customers
+The top three Wholesale customers who have never received a promotion are Umhlanga Fresh 108 at R3.25m, Kalahari Kitchen 42 at R2.32m, and Ridgeway Foods 308 at R2.32m. These are sizeable accounts getting nothing while we support others.
+
+###### 6. Reps are mostly hitting target, except two
+16 out of 18 reps are hitting target. The two missing are Sipho Steyn in KwaZulu-Natal and Johan Naidoo in Gauteng North.
+
+###### 7. The year is seasonal and December is the hole
+Revenue peaks in June-July, then drops steadily to December. December-January are the quietest months, R29.9m in Dec 2023 and R32.6m in Dec 2024.
 
 ----
 ## 📬 References
