@@ -159,7 +159,7 @@ Gross margin fell from 34.7% in FY2024 to 33.0% in FY2025, while revenue grew ne
 ###### The margin decline was not because Sizwe Coffee did not make enough revenue got. In short, looking at each product line, not much declined. Bulk was 19.89% last year and 19.91% this year, basically the same. House Blend was 38.32% and now 38.34%, also the same. Single Origin, Capsules, Decaf, were all flat too. What actually happened is we just sold a lot more of the less expensive products. Bulk went from R110.3m to R161.5m, which is like a 46% jump, and its share went from 25% to almost 34% of total revenue. At the same time all the higher-margin stuff went down. So total revenue still grew from R441m to R480m, around 9%, but that growth was all Bulk. Bulk only makes about 20% margin while the others make 35-44%, when Bulk becomes a bigger part of the mix, the overall average declines. That's how Gross margin fell from 34.7% in FY24 to 33.0% in FY25. The product pricing is not problem, it's just the mix shifting to Bulk.
 
 ----
-## 🔍 Key insights: Main Findings for Nomsa and Bongani1. 
+## 🔍 Key insights: Main Findings for Nomsa and Bongani. 
 
 ###### 1. Growth is real, but it is all Wholesale and all Bulk
 Total revenue grew from R441m to R480m, up about 9%. Wholesale drove most of it, +R27m vs +R12m from Subscription. Inside that, Bulk Commercial did all the heavy lifting, going from R110.3m to R161.5m, up 46%. We did not grow everywhere, we grew in one channel and one product.
@@ -185,10 +185,7 @@ Revenue peaks in June-July, then drops steadily to December. December-January ar
 ----
 ## 📬 References
 
-🔗[DAX function reference](https://learn.microsoft.com/dax/)
-
 📘[Nova Retail Group — Sales Analytics by Clarence Mantiya](https://github.com/Clarence-Mantiya/test-project2/blob/main/README.md?plain=1) for Github layout
-
 
 ---
 
@@ -197,3 +194,4 @@ Revenue peaks in June-July, then drops steadily to December. December-January ar
 - 💼 LinkedIn: https://www.linkedin.com/in/kgolagano-naomi-selebano/
 - 📧 Email: kgolaganonaomi1@gmail.com
 
+ ---
