@@ -1,5 +1,6 @@
 ## 🧠 Witle Academy SQL Assignment 2 
----
+
+
 ## 🗺️ Project overview:
 
 This project was done for Nomsa Dlamini, the Financial Director, and Bongani Twala, the National Sales Manager, ahead of their meeting.Nomsa wanted to understand the money side — where revenue and profit are coming from, whether we are getting paid on time, how the year shapes up, and why gross margin fell from 34.7% in FY2024 to 33.0% in FY2025 even though revenue grew by about 9%.Bongani wanted to understand the sales side — who our biggest customers are, which sizeable Wholesale customers are not getting any trade promotion support, whether the sales reps are hitting their targets, and when in the year we are busiest and quietest.
@@ -14,7 +15,7 @@ This project was done for Nomsa Dlamini, the Financial Director, and Bongani Twa
 ###### Task 7 - The shape of the year 
 ###### Task 8 - Margin Moved
 
-----
+
 ## 📦 The dataset
 
 The full dataset contains six CSV files. 
@@ -44,24 +45,38 @@ The full dataset contains six CSV files.
 • ar_ledger.customer_id → customers.customer_id
 
 • rep_visits.customer_id and trade_promotions.customer_id → customers.customer_id
-Two things were important throughout the analysis.
+
+###### Two things were important throughout the analysis.
 PS: Revenue lives on `sales_lines`, not on `sales_orders` - an order has no value of its own, only the sum of its lines. 
 PS: `channel` appears on both `customers` `sales_orders` - use whichever the question points at, and be ready to explain why they agree because customers mostly order through their own channel.
 
-----
+
 ## 💻 Skills demonstrated
-- SQL: Joins (Task 2, 3, 4, 5, 6); Aggregations (Task 2, 6); CASE (Task 1, 3, 8); Expressions (Task 1, 3, 8); CTEs (Task 7); Window Functions(Task 1, 3, 8), Ranking (Task 1, 3, 8)
-- DAX: time intelligence, ranking, customer cohort logic
-- Data validation and reconciliation
-- Data quality auditing and remediation
-- Technical writing and documentation
+
+###### SQL Joins — Task 2, 3, 4, 5, 6
+Used to join sales_lines to sales_orders for revenue, rep_visits.customer_id and trade_promotions.customer_id to customers.customer_id, and customers to sales reps. Also used LEFT JOIN in Task 4 and Task 6 so no customer or rep was dropped if they had no rep or no revenue.Aggregations — Task 2, 6, 7, 8
+Used SUM() for revenue, cost and gross profit, COUNT() for invoices, and AVG() for days to settle and monthly average revenue. Grouped by product line, channel, rep, and month.
+###### CASE Expressions — Task 1, 3, 8
+CASE to create FY2024 and FY2025 from order_date, to flag invoices as settled vs still open, and to split revenue by financial year for the margin analysis.
+###### Expressions — Task 1, 3, 8
+Calculated gross margin %, share of revenue %, growth %, % of target, and days to settle using gross_profit / revenue, revenue / total_revenue, and settled_date - invoice_date.
+###### .CTEs — Task 7, 8
+Used CTEs to first calculate yearly totals and monthly totals, then join them back to calculate share of revenue, rolling 3-month average, and month-on-month change without repeating the same logic.
+###### Window Functions / Ranking — Task 1, 3, 7, 8
+Used LAG() for previous month revenue, rolling average over 3 months, and ROW_NUMBER() / RANK() style logic to get Top 10 customers in Task 4 and Top 15 in Task 5.
+###### DAX, Data Validation and Reconciliation
+Used DAX for time intelligence and ranking checks, and reconciled totals across tasks — e.g. total revenue R441m in FY2024 and R480m in FY2025 ties from Task 1 to Task 8. Checked for NULLs with COALESCE so missing reps did not silently drop rows.
+
+###### Data Quality Auditing and Technical Writing
+Checked for duplicate joins, missing reps, and open vs settled invoices, and wrote up each finding in plain language for Nomsa and Bongani.
 
 
 ## 💻 How to run: Tools
 - Databricks (SQL)
 - GitHub
+- DAX 
   
-----
+
 ## 💻 Queries Run and Results Output 
 
 All queries were run in Databricks (SQL), and each task is written up below with the query, the result, and what it means for Nomsa and Bongani.
@@ -164,7 +179,6 @@ Gross margin fell from 34.7% in FY2024 to 33.0% in FY2025, while revenue grew ne
 ###### The margin decline was not because Sizwe Coffee did not make enough revenue got. In short, looking at each product line, not much declined. Bulk was 19.89% last year and 19.91% this year, basically the same. House Blend was 38.32% and now 38.34%, also the same. Single Origin, Capsules, Decaf, were all flat too. What actually happened is we just sold a lot more of the less expensive products. Bulk went from R110.3m to R161.5m, which is like a 46% jump, and its share went from 25% to almost 34% of total revenue. At the same time all the higher-margin stuff went down. So total revenue still grew from R441m to R480m, around 9%, but that growth was all Bulk. Bulk only makes about 20% margin while the others make 35-44%, when Bulk becomes a bigger part of the mix, the overall average declines. That's how Gross margin fell from 34.7% in FY24 to 33.0% in FY25. The product pricing is not problem, it's just the mix shifting to Bulk.
 
 
-----
 ## 🔍 Key insights: Main Findings for Nomsa and Bongani. 
 
 ###### 1. Growth is real, but it is all Wholesale and all Bulk
@@ -188,12 +202,12 @@ The top three Wholesale customers who have never received a promotion are Umhlan
 ###### 7. The year is seasonal and December is the hole
 Revenue peaks in June-July, then drops steadily to December. December-January are the quietest months, R29.9m in Dec 2023 and R32.6m in Dec 2024.
 
-----
+
 ## 📬 References
 
 📘[Nova Retail Group — Sales Analytics by Clarence Mantiya](https://github.com/Clarence-Mantiya/test-project2/blob/main/README.md?plain=1) for Github layout
 
----
+
 ## ⭐ Let's Connect
 
 💼 LinkedIn: https://www.linkedin.com/in/kgolagano-naomi-selebano/
