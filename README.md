@@ -124,7 +124,7 @@ Each sales representative carries a monthly revenue target. Return every sales r
 
                                                Full List of all 18 Sales Representatives
 
-![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%206B.png?raw=true)                                              
+![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%206B.png?raw=true)                                          
 
 ##### Task 7 - The shape of the year 
 Return monthly revenue across the full two years, with the percentage change on the previous month and a rolling three-month average alongside it. In two sentences: is there a seasonal pattern, and when is Sizwe's quietest month?
