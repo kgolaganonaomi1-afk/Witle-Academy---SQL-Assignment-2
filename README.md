@@ -70,7 +70,9 @@ Checked for duplicate joins, missing reps, and open vs settled invoices, and wro
 
 ## 💻 How to run: Tools
 Databricks (SQL)
+
 GitHub
+
 DAX 
   
 
