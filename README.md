@@ -203,9 +203,18 @@ Revenue peaks in June-July, then drops steadily to December. December-January ar
 ## 📬 References
 📘[Nova Retail Group — Sales Analytics by Clarence Mantiya](https://github.com/Clarence-Mantiya/test-project2/blob/main/README.md?plain=1) for Github layout
 
+## 👤 About me
 
-## ⭐ Let's Connect
-💼 LinkedIn: https://www.linkedin.com/in/kgolagano-naomi-selebano/
-📧 Email: kgolaganonaomi1@gmail.com
+I'm a data analyst building portfolio projects in SQL, Power BI and Python.
+
+- 🌐 Portfolio: https://github.com/kgolaganonaomi1-afk
+- 💼 LinkedIn: https://www.linkedin.com/in/kgolagano-naomi-selebano/
+- 📧 Email: kgolaganonaomi1gmail.com
+
+If you found this project useful, give it a ⭐ on GitHub.
+
+---
+
+*Built as part of the Witle Academy Data Analytics Programme.*
 
 ---
