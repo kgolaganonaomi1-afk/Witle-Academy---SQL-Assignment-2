@@ -133,9 +133,17 @@ Each sales representative carries a monthly revenue target. Return every sales r
 Return monthly revenue across the full two years, with the percentage change on the previous month and a rolling three-month average alongside it. In two sentences: is there a seasonal pattern, and when is Sizwe's quietest month?
 ##### Task 7 Answer - The shape of the year 
 
-[image alt](
+![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%207A.png?raw=true)
 
-Yes, there is a clear seasonal change. Revenue peaks mid-year (June–July), declines steadily from August to a December. The cycle repeating consistently across both years. December is Sizwe's quietest month, posting the lowest revenue of each year (29.9M in 2023, 32.6M in 2024). 
+                                             List for Pattern Recognition
+
+![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%207B.png?raw=true)
+
+                                              Full list with highest Revenue generation being at the end
+
+![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%207C.png?raw=true)
+
+Yes, there is a seasonal pattern. Revenue peaks mid-year June–July, declines steadily from August to a December. The cycle repeating consistently across both years. December-January are Sizwe's quietest months/seasons, posting the lowest revenue of each year (29.9M in 2023, 32.6M in 2024). 
 
 ##### Task 8 - Why has the margin moved? 
 Gross margin fell from 34.7% in FY2024 to 33.0% in FY2025, while revenue grew nearly 9%. Nobody can explain it. For each product line, return revenue and gross margin for each financial year, plus that line's share of total revenue in that year. Then answer, in a short paragraph: what caused the margin decline? Your answer must point at specific numbers in your result. 
