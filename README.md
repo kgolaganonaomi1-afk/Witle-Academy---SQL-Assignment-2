@@ -1,5 +1,4 @@
 ## 🧠 Witle Academy SQL Assignment 2 
-
 ---
 ## 🗺️ Project overview:
 
@@ -188,7 +187,6 @@ Revenue peaks in June-July, then drops steadily to December. December-January ar
 📘[Nova Retail Group — Sales Analytics by Clarence Mantiya](https://github.com/Clarence-Mantiya/test-project2/blob/main/README.md?plain=1) for Github layout
 
 ---
-
 ## ⭐ Let's Connect
 
 💼 LinkedIn: https://www.linkedin.com/in/kgolagano-naomi-selebano/
