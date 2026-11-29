@@ -199,9 +199,14 @@ The top three Wholesale customers who have never received a promotion are Umhlan
 ###### 7. The year is seasonal and December is the hole
 Revenue peaks in June-July, then drops steadily to December. December-January are the quietest months, R29.9m in Dec 2023 and R32.6m in Dec 2024.
 
+## 📖 References
 
-## 📬 References
-📘[Nova Retail Group — Sales Analytics by Clarence Mantiya](https://github.com/Clarence-Mantiya/test-project2/blob/main/README.md?plain=1) for Github layout
+Resources and references used while building this project:
+
+- Kimball, Ralph. *The Data Warehouse Toolkit, 3rd Edition*. Wiley, 2013. (Star schema design and dimensional modelling.)
+- PostgreSQL Documentation: [Window functions](https://www.postgresql.org/docs/current/tutorial-window.html)
+
+The Nova Retail Group dataset is fictional. All customer, sales, and store data was synthetically generated for this project. No real personal data is included.
 
 ## 👤 About me
 
@@ -216,5 +221,3 @@ If you found this project useful, give it a ⭐ on GitHub.
 ---
 
 *Built as part of the Witle Academy Data Analytics Programme.*
-
----
