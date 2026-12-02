@@ -31,7 +31,6 @@ The full dataset contains six CSV files.
 ## 📦 How the tables connect
 
 • sales_orders.customer_id → customers.customer_id
-
 • sales_orders.order_id → sales_lines.order_id
 
 • sales_lines.sku → products.sku
