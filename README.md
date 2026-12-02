@@ -1,19 +1,17 @@
 ## 🧠 Witle Academy SQL Assignment 2 
 
-
 ## 🗺️ Project overview:
 This project was done for Nomsa Dlamini, the Financial Director, and Bongani Twala, the National Sales Manager, ahead of their meeting. Nomsa wanted to understand the money side; where revenue and profit are coming from, whether we are getting paid on time, how the year shapes up, and why gross margin fell from 34.7% in FY2024 to 33.0% in FY2025 even though revenue grew by about 9%. Bongani wanted to understand the sales side; who our biggest customers are, which sizeable Wholesale customers are not getting any trade promotion support, whether the sales reps are hitting their targets, and when in the year we are busiest and quietest.
 
 # The tasks 
-###### Task 1 - Channel performance 
-###### Task 2 - Where the profit actually comes from 
-###### Task 3 - The collections problem 
-###### Task 4 - The ten accounts that matter most 
-###### Task 5 - A commercial gap 
-###### Task 6 - Sales representatives hitting target 
-###### Task 7 - The shape of the year 
-###### Task 8 - Margin Moved
-
+###### Task 1: Channel performance 
+###### Task 2: Where the profit actually comes from 
+###### Task 3: The collections problem 
+###### Task 4: The ten accounts that matter most 
+###### Task 5: A commercial gap 
+###### Task 6: Sales representatives hitting target 
+###### Task 7: The shape of the year 
+###### Task 8: Margin Moved
 
 ## 📦 The dataset
 The full dataset contains six CSV files. 
@@ -45,11 +43,11 @@ The full dataset contains six CSV files.
 • rep_visits.customer_id and trade_promotions.customer_id → customers.customer_id
 
 ###### Two things were important throughout the analysis.
-PS: Revenue lives on `sales_lines`, not on `sales_orders` - an order has no value of its own, only the sum of its lines. 
-PS: `channel` appears on both `customers` `sales_orders` - use whichever the question points at, and be ready to explain why they agree because customers mostly order through their own channel.
-
+PS: Revenue lives on `sales_lines`, not on `sales_orders` → an order has no value of its own, only the sum of its lines. 
+PS: `channel` appears on both `customers` `sales_orders` → use whichever the question points at, and be ready to explain why they agree because customers mostly order through their own channel.
 
 ## 💻 Skills demonstrated
+
 ###### SQL Joins — Task 2, 3, 4, 5, 6
 Used to join sales_lines to sales_orders for revenue, rep_visits.customer_id and trade_promotions.customer_id to customers.customer_id, and customers to sales reps. Also used LEFT JOIN in Task 4 and Task 6 so no customer or rep was dropped if they had no rep or no revenue.Aggregations — Task 2, 6, 7, 8
 Used SUM() for revenue, cost and gross profit, COUNT() for invoices, and AVG() for days to settle and monthly average revenue. Grouped by product line, channel, rep, and month.
