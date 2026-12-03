@@ -3,7 +3,6 @@
 ## 📌 Table of contents
 
 - [Project overview](#-project-overview)
-- [The dataset](#-the-dataset)
 - [Tools & skills used](#-tools--skills-used)
 - [How the tables connect](#-how-the-tables-connect)
 - [Skills demonstrated](#-skills-demonstrated)
