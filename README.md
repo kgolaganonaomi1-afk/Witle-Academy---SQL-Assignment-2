@@ -104,7 +104,7 @@ For each product line, return revenue, cost of goods, gross profit and gross mar
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%202.png?raw=true)
 
-###### Product Line: House Blend earns the most profit at R107.1m. Product Line: Single Origin has the highest margin at 44.27%, compared to 38.33% for Product Line: House Blend. Product Line: Bulk Commercials at is the outlier.
+###### Product Line: House Blend earns the most profit at R107.1m. Product Line: Single Origin has the highest margin at 44.27%, compared to 38.33% for Product Line: House Blend. Product Line: Bulk Commercials at is the outlier at 19.9%.
 
 
 ##### Task 3 - The collections problem 
