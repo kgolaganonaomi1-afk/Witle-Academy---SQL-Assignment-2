@@ -99,12 +99,12 @@ FY2024 is orders placed on or before 30 June 2024. FY2025 is everything after th
 
 
 ##### Task 2 - Where the profit actually comes from 
-For each product line, return revenue, cost of goods, gross profit and gross margin percentage. Sort by gross profit. In one or two sentences under your query: which line earns the most profit, and is it the same line that earns the highest margin?  
+For each product line, return revenue, cost of goods, gross profit and gross margin percentage. Sort by gross profit. Which line earns the most profit, and is it the same line that earns the highest margin.
 ##### Task 2 Answer - Where the profit actually comes from 
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%202.png?raw=true)
 
-###### Product Line: House Blend earns the most profit at R107.1m. Product Line: Single Origin has the highest margin at 44.27%, compared to 38.33% for Product Line: House Blend.
+###### Product Line: House Blend earns the most profit at R107.1m. Product Line: Single Origin has the highest margin at 44.27%, compared to 38.33% for Product Line: House Blend. Product Line: Bulk Commercials at is the outlier.
 
 
 ##### Task 3 - The collections problem 
