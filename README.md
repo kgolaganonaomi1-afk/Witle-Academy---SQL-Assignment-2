@@ -4,7 +4,6 @@
 
 - [Project overview](#-project-overview)
 - [The dataset](#-the-dataset)
-- 
 - [What I built](#-what-i-built)
 - [Tools & skills used](#-tools--skills-used)
 - [How the tables connect](#-how-the-tables-connect)
