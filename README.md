@@ -3,7 +3,7 @@
 ## 📌 Table of contents
 
 - [Project overview](#-project-overview)
-- [Tools & skills used](#-tools--skills-used)
+- [The dataset](#the-dataset)
 - [How the tables connect](#-how-the-tables-connect)
 - [Skills demonstrated](#-skills-demonstrated)
 - [How to run](#-how-to-run)
@@ -12,7 +12,6 @@
 - [About me](#-about-me)
 
 ## 🗺️ Project overview:
-This project was done for Nomsa Dlamini, the Financial Director, and Bongani Twala, the National Sales Manager, ahead of their meeting. Nomsa wanted to understand the money side; where revenue and profit are coming from, whether we are getting paid on time, how the year shapes up, and why gross margin fell from 34.7% in FY2024 to 33.0% in FY2025 even though revenue grew by about 9%. Bongani wanted to understand the sales side; who our biggest customers are, which sizeable Wholesale customers are not getting any trade promotion support, whether the sales reps are hitting their targets, and when in the year we are busiest and quietest. The projects questions are found [Questions](Questionns).
 
 # The tasks 
 ###### Task 1: Channel performance
@@ -192,7 +191,7 @@ Gross margin fell from 34.7% in FY2024 to 33.0% in FY2025, while revenue grew ne
 Overall margin fell from 34.7% to 33.0%. But no product line actually got worse. Bulk stayed at 19.89% to 19.91%, House Blend at 38.32% to 38.34%, and Single Origin at 44.24% to 44.31%. What changed is Bulk's share went from 25.02% to 33.65% of total revenue, while House Blend fell from R141.7m to R115.3m and the other higher-margin lines all fell too.
 
 ###### 2. HouseBlend makes the money, Single Origin makes the best rate
-House Blend earns the most profit at R107.1m, even though Single Origin has the highest margin at 44.27% vs 38.33% for House Blend. If House Blend keeps shrinking, our profit pool shrinks with it, because Bulk at 20% margin cannot replace it.
+House Blend earns the most profit at R107.1m, even though Single Origin has the highest margin at 44.27% vs 38.33% for House Blend. If House Blend keeps shrinking, our profit pool shrinks with it, because Bulk at 20% margin cannot replace it. Bulk Commercials being the outlier at 19.9%.
 
 ###### 3. The collections problem is Wholesale, not the whole business
 Wholesale has 3,454 invoices still open and R67.7m outstanding. Subscription only has 44 open and R0.73m outstanding. This is not a general customers pay slowly problem, it is a Wholesale problem.
