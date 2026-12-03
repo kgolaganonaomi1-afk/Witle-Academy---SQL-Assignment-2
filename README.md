@@ -11,7 +11,7 @@
 - [References](#-references)
 - [About me](#-about-me)
 
-## 🗺️ Project overview
+## 🗺️ Project overview:
 
 # The tasks 
 ###### Task 1: Channel performance
