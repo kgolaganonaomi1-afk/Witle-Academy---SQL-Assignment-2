@@ -1,5 +1,19 @@
 ## 🧠 Witle Academy SQL Assignment 2 
 
+## 📌 Table of contents
+
+- [Project overview](#-project-overview)
+- [The dataset](#-the-dataset)
+- 
+- [What I built](#-what-i-built)
+- [Tools & skills used](#-tools--skills-used)
+- [How the tables connect](#-how-the-tables-connect)
+- [Skills demonstrated](#-skills-demonstrated)
+- [How to run](#-how-to-run)
+- [Key insights](#-key-insights)
+- [References](#-references)
+- [About me](#-about-me
+
 ## 🗺️ Project overview:
 This project was done for Nomsa Dlamini, the Financial Director, and Bongani Twala, the National Sales Manager, ahead of their meeting. Nomsa wanted to understand the money side; where revenue and profit are coming from, whether we are getting paid on time, how the year shapes up, and why gross margin fell from 34.7% in FY2024 to 33.0% in FY2025 even though revenue grew by about 9%. Bongani wanted to understand the sales side; who our biggest customers are, which sizeable Wholesale customers are not getting any trade promotion support, whether the sales reps are hitting their targets, and when in the year we are busiest and quietest. The projects questions are found [Questions](Questionns).
 
@@ -66,10 +80,11 @@ Used DAX for time intelligence and ranking checks, and reconciled totals across 
 ###### Data Quality Auditing and Technical Writing
 Checked for duplicate joins, missing reps, and open vs settled invoices, and wrote up each finding in plain language for Nomsa and Bongani.
 
-## 💻 How to run: Tools
+## 💻 How to run
 Databricks (SQL)
 
 GitHub
+
 
 ## 💻 Queries Run and Results Output 
 All queries were run in Databricks (SQL), and each task is written up below with the query, the result, and what it means for Nomsa and Bongani.
@@ -172,7 +187,8 @@ Gross margin fell from 34.7% in FY2024 to 33.0% in FY2025, while revenue grew ne
 ###### The margin decline was not because Sizwe Coffee did not make enough revenue got. In short, looking at each product line, not much declined. Bulk was 19.89% last year and 19.91% this year, basically the same. House Blend was 38.32% and now 38.34%, also the same. Single Origin, Capsules, Decaf, were all flat too. What actually happened is we just sold a lot more of the less expensive products. Bulk went from R110.3m to R161.5m, which is like a 46% jump, and its share went from 25% to almost 34% of total revenue. At the same time all the higher-margin stuff went down. So total revenue still grew from R441m to R480m, around 9%, but that growth was all Bulk. Bulk only makes about 20% margin while the others make 35-44%, when Bulk becomes a bigger part of the mix, the overall average declines. That's how Gross margin fell from 34.7% in FY24 to 33.0% in FY25. The product pricing is not problem, it's just the mix shifting to Bulk.
 
 
-## 🔍 Key insights: Main Findings for Nomsa and Bongani. 
+## 🔍 Key insights
+
 ###### 1. Growth is real, but it is all Wholesale and all Bulk
 Total revenue grew from R441m to R480m, up about 9%. Wholesale drove most of it, +R27m vs +R12m from Subscription. Inside that, Bulk Commercial did all the heavy lifting, going from R110.3m to R161.5m, up 46%. We did not grow everywhere, we grew in one channel and one product.
 
@@ -185,7 +201,7 @@ House Blend earns the most profit at R107.1m, even though Single Origin has the 
 ###### 4. The collections problem is Wholesale, not the whole business
 Wholesale has 3,454 invoices still open and R67.7m outstanding. Subscription only has 44 open and R0.73m outstanding. This is not a general customers pay slowly problem, it is a Wholesale problem.
 
-###### 5. izwe Coffee is missing trade support for big Wholesale customers
+###### 5. Sizwe Coffee is missing trade support for big Wholesale customers
 The top three Wholesale customers who have never received a promotion are Umhlanga Fresh 108 at R3.25m, Kalahari Kitchen 42 at R2.32m, and Ridgeway Foods 308 at R2.32m. These are sizeable accounts getting nothing while we support others.
 
 ###### 6. Reps are mostly hitting target, except two
