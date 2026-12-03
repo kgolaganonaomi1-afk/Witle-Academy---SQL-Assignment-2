@@ -113,7 +113,7 @@ Nomsa suspects the business is being paid more slowly than it used to be, and wa
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Witle-Academy---SQL-Assignment-2/blob/main/Queries/Task%203.png?raw=true)
 
-###### I would first investiage the Wholesale channel as this is where the collections problem sits. Wholesale channel has 3,454 invoices still open and R67.7m outstanding, compared to 44 open invoices and R0.73m outstanding for Subscription channel. 
+###### I would first investiage the Wholesale channel as this is where the collections problem sits. Wholesale channel has 3,454 invoices still open and R87,85m outstanding, compared to 44 open invoices and R7,51m outstanding for Subscription channel. 
 
 
 ##### Task 4 - The ten accounts that matter most 
@@ -188,25 +188,22 @@ Gross margin fell from 34.7% in FY2024 to 33.0% in FY2025, while revenue grew ne
 
 ## 🔍 Key insights
 
-###### 1. Growth is real, but it is all Wholesale and all Bulk
-Total revenue grew from R441m to R480m, up about 9%. Wholesale drove most of it, +R27m vs +R12m from Subscription. Inside that, Bulk Commercial did all the heavy lifting, going from R110.3m to R161.5m, up 46%. We did not grow everywhere, we grew in one channel and one product.
-
-###### 2. The margin drop is a mix problem, not a cost problem
+###### 1. The margin drop is a mix problem, not a cost problem
 Overall margin fell from 34.7% to 33.0%. But no product line actually got worse. Bulk stayed at 19.89% to 19.91%, House Blend at 38.32% to 38.34%, and Single Origin at 44.24% to 44.31%. What changed is Bulk's share went from 25.02% to 33.65% of total revenue, while House Blend fell from R141.7m to R115.3m and the other higher-margin lines all fell too.
 
-###### 3. HouseBlend makes the money, Single Origin makes the best rate
+###### 2. HouseBlend makes the money, Single Origin makes the best rate
 House Blend earns the most profit at R107.1m, even though Single Origin has the highest margin at 44.27% vs 38.33% for House Blend. If House Blend keeps shrinking, our profit pool shrinks with it, because Bulk at 20% margin cannot replace it.
 
-###### 4. The collections problem is Wholesale, not the whole business
+###### 3. The collections problem is Wholesale, not the whole business
 Wholesale has 3,454 invoices still open and R67.7m outstanding. Subscription only has 44 open and R0.73m outstanding. This is not a general customers pay slowly problem, it is a Wholesale problem.
 
-###### 5. Sizwe Coffee is missing trade support for big Wholesale customers
+###### 4. Sizwe Coffee is missing trade support for big Wholesale customers
 The top three Wholesale customers who have never received a promotion are Umhlanga Fresh 108 at R3.25m, Kalahari Kitchen 42 at R2.32m, and Ridgeway Foods 308 at R2.32m. These are sizeable accounts getting nothing while we support others.
 
-###### 6. Reps are mostly hitting target, except two
+###### 5. Reps are mostly hitting target, except two
 16 out of 18 reps are hitting target. The two missing are Sipho Steyn in KwaZulu-Natal and Johan Naidoo in Gauteng North.
 
-###### 7. The year is seasonal and December is the hole
+###### 6. The year is seasonal and December is the hole
 Revenue peaks in June-July, then drops steadily to December. December-January are the quietest months, R29.9m in Dec 2023 and R32.6m in Dec 2024.
 
 ## 📖 References
