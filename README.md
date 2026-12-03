@@ -4,7 +4,6 @@
 
 - [Project overview](#-project-overview)
 - [The dataset](#-the-dataset)
-- [What I built](#-what-i-built)
 - [Tools & skills used](#-tools--skills-used)
 - [How the tables connect](#-how-the-tables-connect)
 - [Skills demonstrated](#-skills-demonstrated)
@@ -17,14 +16,14 @@
 This project was done for Nomsa Dlamini, the Financial Director, and Bongani Twala, the National Sales Manager, ahead of their meeting. Nomsa wanted to understand the money side; where revenue and profit are coming from, whether we are getting paid on time, how the year shapes up, and why gross margin fell from 34.7% in FY2024 to 33.0% in FY2025 even though revenue grew by about 9%. Bongani wanted to understand the sales side; who our biggest customers are, which sizeable Wholesale customers are not getting any trade promotion support, whether the sales reps are hitting their targets, and when in the year we are busiest and quietest. The projects questions are found [Questions](Questionns).
 
 # The tasks 
-###### [Task 1: Channel performance](Task-1:-Channel-performance) 
-###### [Task 2: Where the profit actually comes from](Task-2:-Where-the-profit-actually-comes-from)
-###### [Task 3: The collections problem](Task-3:-The-collections-problem)
-###### [Task 4: The ten accounts that matter most](Task-4:-The-ten-accounts-that-matter-most) 
-###### [Task 5: A commercial gap](Task-5:-A-commercial-gap)
-###### [Task 6: Sales representatives hitting target](Task-6:-Sales-representatives-hitting-target) 
-###### [Task 7: The shape of the year](Task-7:-The-shape-of-the-year)
-###### [Task 8: Margin Moved](Task-8:-Margin-Moved)
+###### Task 1: Channel performance
+###### Task 2: Where the profit actually comes from
+###### Task 3: The collections problem
+###### Task 4: The ten accounts that matter most
+###### Task 5: A commercial gap
+###### Task 6: Sales representatives hitting target
+###### Task 7: The shape of the year
+###### Task 8: Margin Moved
 
 ## 📦 The dataset
 The full dataset contains six CSV files. 
@@ -80,6 +79,7 @@ Used DAX for time intelligence and ranking checks, and reconciled totals across 
 Checked for duplicate joins, missing reps, and open vs settled invoices, and wrote up each finding in plain language for Nomsa and Bongani.
 
 ## 💻 How to run
+
 Databricks (SQL)
 
 GitHub
